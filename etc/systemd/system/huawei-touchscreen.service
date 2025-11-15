@@ -1,0 +1,11 @@
+[Unit]
+Description=Fix Huawei MateBook Touchscreen
+After=multi-user.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/fix-touchscreen
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target
